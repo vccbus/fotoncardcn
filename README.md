@@ -6,7 +6,7 @@ FotonCard 提供万事达和 Visa 虚拟卡自助开卡服务，面向跨境电�
 
 ## 注册开户
 
-前往 [FotonCard 注册页面](https://dashboard.fotoncard.com/#/pages/register?agent=388832) 创建账户。通过此链接进入注册时会附带**邀请码 388832**；请按页面提示填写并核对注册信息。
+前往 **[FotonCard 注册页面](https://dashboard.fotoncard.com/#/pages/register?agent=388832)** 创建账户。通过此链接进入注册时会附带**邀请码 388832**；请按页面提示填写并核对注册信息。
 
 ![FotonCard 注册流程指引截图](FotonCard%E6%B3%A8%E5%86%8C.jpg)
 
