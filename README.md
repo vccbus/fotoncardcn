@@ -56,7 +56,7 @@ FotonCard 提供万事达和 Visa 虚拟卡自助开卡服务，面向跨境电�
 
 **使用时需要注意什么？** 本文信息仅供参考，不构成支付成功、卡片可用性或服务持续性的保证。平台规则可能变化，请以注册后的官方页面及客服确认为准，并遵守相关法律法规及平台条款。
 
-[前往 FotonCard 注册页面](https://dashboard.fotoncard.com/#/pages/register?agent=388832)
+**[前往 FotonCard 注册页面](https://dashboard.fotoncard.com/#/pages/register?agent=388832)**
 
 ## 大额支付卡片额度参考
 
