@@ -6,7 +6,7 @@ FotonCard 提供萬事達（Mastercard）及 Visa 虛擬卡自助開卡服務，
 
 ## 註冊開戶
 
-前往 **[FotonCard 註冊頁面](https://dashboard.fotoncard.com/#/pages/register?agent=388832)** 建立帳戶。透過此連結進入註冊時會附帶**邀請碼 388832**；請按頁面提示填寫並核對註冊資料。
+前往 **[FotonCard 註冊頁面](https://dashboard.kakapayment.com/register?invitationCode=668463)** 建立帳戶。
 
 ![FotonCard 註冊流程指引截圖](FotonCard%E6%B3%A8%E5%86%8C.jpg)
 
@@ -56,7 +56,7 @@ FotonCard 提供萬事達（Mastercard）及 Visa 虛擬卡自助開卡服務，
 
 **使用時需要注意什麼？** 本文資訊僅供參考，不構成支付成功、卡片可用性或服務持續性的保證。平台規則可能變動，請以註冊後的官方頁面及客服確認為準，並遵守相關法例及平台條款。
 
-**[前往 FotonCard 註冊頁面](https://dashboard.fotoncard.com/#/pages/register?agent=388832)**
+**[前往 FotonCard 註冊頁面](https://dashboard.kakapayment.com/register?invitationCode=668463)**
 
 ## 大額支付卡片額度參考
 
