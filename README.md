@@ -8,7 +8,7 @@ Kaka Card 提供萬事達（Mastercard）及 Visa 虛擬卡自助開卡服務，
 
 前往 **[Kaka Card 註冊頁面](https://dashboard.kakapayment.com/register?invitationCode=668463)** 建立帳戶。
 
-![Kaka Card 註冊流程指引截圖](FotonCard%E6%B3%A8%E5%86%8C.jpg)
+![Kaka Card 註冊流程指引截圖](kaka-signup.jpg)
 
 ## 儲值與開卡
 
