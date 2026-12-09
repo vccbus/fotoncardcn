@@ -1,14 +1,14 @@
-# FotonCard 虛擬信用卡值得用嗎？福田虛擬卡在線開卡與儲值指南（2026）
+# Kaka Card 虛擬信用卡值得用嗎？卡卡虛擬卡在線開卡與儲值指南（2026）
 
-## 福田虛擬卡簡介
+## 卡卡虛擬卡簡介
 
-FotonCard 提供萬事達（Mastercard）及 Visa 虛擬卡自助開卡服務，服務對象為跨境電商、廣告營銷及企業拓展海外市場等線上支付需求。平台與多家銀行及發卡機構合作，支援用戶按業務場景選擇卡片，並管理儲值、交易等操作。實際可用功能、申請條件及收費請以註冊後的平台頁面說明為準。
+Kaka Card 提供萬事達（Mastercard）及 Visa 虛擬卡自助開卡服務，服務對象為跨境電商、廣告營銷及企業拓展海外市場等線上支付需求。平台與多家銀行及發卡機構合作，支援用戶按業務場景選擇卡片，並管理儲值、交易等操作。實際可用功能、申請條件及收費請以註冊後的平台頁面說明為準。
 
 ## 註冊開戶
 
-前往 **[FotonCard 註冊頁面](https://dashboard.kakapayment.com/register?invitationCode=668463)** 建立帳戶。
+前往 **[Kaka Card 註冊頁面](https://dashboard.kakapayment.com/register?invitationCode=668463)** 建立帳戶。
 
-![FotonCard 註冊流程指引截圖](FotonCard%E6%B3%A8%E5%86%8C.jpg)
+![Kaka Card 註冊流程指引截圖](FotonCard%E6%B3%A8%E5%86%8C.jpg)
 
 ## 儲值與開卡
 
